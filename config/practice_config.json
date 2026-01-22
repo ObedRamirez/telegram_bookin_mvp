@@ -1,0 +1,33 @@
+{
+  "name": "Medical Practice",
+  "address": "123 Main Street",
+  "phone": "+1234567890",
+  "emergency_note": "For emergencies, please call emergency services",
+  "timezone": "America/New_York",
+  "hours": {
+    "monday": {"start": "09:00", "end": "17:00", "lunch_start": "13:00", "lunch_end": "14:00"},
+    "tuesday": {"start": "09:00", "end": "17:00", "lunch_start": "13:00", "lunch_end": "14:00"},
+    "wednesday": {"start": "09:00", "end": "17:00", "lunch_start": "13:00", "lunch_end": "14:00"},
+    "thursday": {"start": "09:00", "end": "17:00", "lunch_start": "13:00", "lunch_end": "14:00"},
+    "friday": {"start": "09:00", "end": "17:00", "lunch_start": "13:00", "lunch_end": "14:00"},
+    "saturday": null,
+    "sunday": null
+  },
+  "rules": {
+    "same_day_cutoff": "17:00",
+    "last_bookable": "16:00",
+    "closed_days": [],
+    "services": {
+      "dentist": {"duration": 60, "name": "Dentist"},
+      "general": {"duration": 30, "name": "General Consultation"}
+    }
+  },
+  "messages": {
+    "greeting": "Hi! I'm the practice assistant. What would you like to do today?",
+    "pricing": "Dentist: Standard consultation fee\nGeneral Consultation: Standard fee\nFor detailed pricing, please speak with our staff.",
+    "location": "We are located at:\n📍 123 Main Street\n\nOffice Hours:\nMon-Fri: 9:00 AM - 5:00 PM\nClosed: Sat-Sun",
+    "cancellation_policy": "Please notify us as soon as possible if you need to cancel or reschedule.",
+    "human_handoff": "Connecting you to a staff member..."
+  },
+  "calendar_id": "primary"
+}
